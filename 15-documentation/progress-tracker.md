@@ -13,7 +13,7 @@
 - [x] Official segmented homelab blueprint agreed
 - [x] Core VM roles and planned RAM allocation defined
 - [x] MGMT, APP, and DB network ranges selected
-- [ ] Complete architecture and topology review
+- [x] Complete architecture and topology documentation
 - [ ] Confirm VirtualBox host-only network and adapter mapping
 - [ ] Confirm final IP assignment method and record actual addresses
 
